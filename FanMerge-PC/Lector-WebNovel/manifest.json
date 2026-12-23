@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "FanMerge · Lector de WebNovel",
+  "version": "0.8.20",
+  "description": "Conecta el panel local de FanMerge con una pestaña para las obras públicas de WebNovel que elijas.",
+  "action":{"default_title":"Enviar historia a FanMerge","default_popup":"popup.html"},
+  "permissions": ["storage", "alarms"],
+  "host_permissions": ["https://www.webnovel.com/*", "https://m.webnovel.com/*"],
+  "background": {"service_worker": "pestana.js"},
+  "content_scripts": [
+    {
+      "matches": ["http://127.0.0.1/*","http://localhost/*"],
+      "js": ["rutas.js", "panel.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://www.webnovel.com/book/*","https://www.webnovel.com/*/book/*",
+        "https://m.webnovel.com/book/*","https://m.webnovel.com/*/book/*"
+      ],
+      "js": ["rutas.js","lectura.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

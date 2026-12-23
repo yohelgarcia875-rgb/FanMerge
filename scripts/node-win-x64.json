@@ -1,0 +1,10 @@
+{
+  "name": "Node.js",
+  "version": "24.22.3",
+  "platform": "win32-x64",
+  "archiveUrl": "https://nodejs.org/dist/v24.22.3/node-v24.22.3-win-x64.zip",
+  "checksumsUrl": "https://nodejs.org/dist/v24.22.3/SHASUMS256.txt",
+  "archiveSha256": "e612af99f626ab415ea225af6bce5c971feb448cb5cae250bb1c3fa50c5f7d9f",
+  "executableSha256": "86fc4785327db5f5c7558dc6156c543b433c313e813a222e088086222ab4afa6",
+  "verification": "SHA-256 matches the official HTTPS checksum file and the release checksum pinned in the packaging source. The executable is copied without modification."
+}

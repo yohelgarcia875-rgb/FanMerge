@@ -1,0 +1,422 @@
+﻿FANMERGE PARA WINDOWS — GUÍA DE USO
+Versión 0.8.20-preview · Windows 10/11 de 64 bits (Intel o AMD)
+
+ACTUALIZAR DESDE 0.8.15 HASTA 0.8.19
+
+Pausa la descarga y cierra FanMerge. Extrae el nuevo paquete y ejecuta
+Instalar-FanMerge.cmd desde la carpeta nueva. Se mantienen las obras de
+la biblioteca de tu cuenta de Windows. No desinstales la versión anterior.
+
+El lector anterior 0.8.19 sigue siendo compatible. Para usar el nuevo
+procesamiento y ver el desglose de la lectura, actualiza el lector al
+instalar 0.8.20. Ve a edge://extensions y pulsa «Recargar» si cargaste el
+lector de la carpeta instalada. Si lo cargaste desde otra carpeta,
+desactiva el anterior e instala el lector incluido, como se indica abajo.
+
+INSTALAR EN EL PC
+
+1. Descarga FanMerge-PC-0.8.20-preview-Windows-x64.zip.
+2. En el Explorador de archivos, haz clic derecho sobre el ZIP y elige
+   «Extraer todo». Abre la carpeta extraída FanMerge-PC.
+3. Haz doble clic en Instalar-FanMerge.cmd.
+4. Al terminar, FanMerge se abrirá y tendrás un acceso directo «FanMerge»
+   en el escritorio y en el menú Inicio.
+
+El paquete ya contiene su motor de ejecución. No necesitas instalar Node.js,
+npm, Python, Calibre ni escribir comandos. El instalador trabaja en tu cuenta
+de Windows y no necesita permisos de administrador.
+
+Necesitas un navegador instalado. FanMerge intentará abrir una ventana de
+aplicación de Edge o Chrome; si no encuentra uno compatible, abrirá el
+navegador predeterminado. La dirección 127.0.0.1 corresponde a tu propio PC.
+
+WEBNOVEL · EMPEZAR SOLO CON EL ENLACE
+
+1. Ejecuta Instalar-FanMerge.cmd y comprueba que figure la versión 0.8.20.
+   Si ya tienes una biblioteca, no desinstales la aplicación anterior.
+2. En «Añadir historia» pega la portada, el catálogo o un capítulo. Verás
+   «WebNovel · Lectura directa» si el lector opcional no está conectado.
+3. Marca el permiso de lectura, pulsa «Analizar enlace» y revisa el índice.
+   Pulsa «Guardar» para recopilar los capítulos públicos.
+
+Para una historia que ya está en tu biblioteca, ve a «Descargas» y pulsa
+«Retomar en WebNovel». La aplicación conserva los capítulos guardados y
+reanuda los pendientes. Si todo el motor está pausado, reanúdalo primero.
+
+La lectura directa usa el catálogo móvil público con el número de la obra.
+No necesita extensión, Python ni un navegador automatizado. Se conserva
+el enlace original de la obra para usarlo en el navegador. Si instalaste
+un lector antiguo y quieres probar solo el enlace, desactiva el lector
+en Extensiones y vuelve a abrir FanMerge.
+
+SI WEBNOVEL SOLICITA UNA VERIFICACIÓN
+
+El modo directo se detiene cuando el sitio exige una verificación.
+Si puedes leer la obra en tu navegador habitual, puedes utilizar el lector
+opcional para esa misma sesión. No se copian cookies ni contraseñas.
+
+1. Con FanMerge instalado, ejecuta Configurar-WebNovel.cmd en la carpeta
+   extraída. También puedes ir a edge://extensions o chrome://extensions
+   en el perfil desde el que abres FanMerge.
+2. Activa el modo de desarrollador y elige «Cargar desempaquetada» o
+   «Cargar extensión sin empaquetar». Selecciona esta carpeta.
+
+   %LOCALAPPDATA%\FanMerge\app\Lector-WebNovel
+
+   Si utilizas la descarga independiente del lector, extrae el ZIP en una
+   carpeta permanente y elige Lector-WebNovel, que contiene manifest.json.
+   Carga una sola copia. Si ya la cargaste desde la carpeta instalada,
+   pulsa «Recargar» en la extensión y revisa que figure la versión 0.8.20.
+3. Vuelve a abrir FanMerge en ese perfil. Pega el enlace en «Añadir historia».
+   Con el lector conectado, verás «Lector 0.8.20 listo». También puedes abrir
+   una obra de WebNovel y pulsar el icono de FanMerge → «Enviar a FanMerge».
+   El botón solo rellena el enlace en el panel local. Confirma el permiso
+   y pulsa «Analizar enlace». Para una obra guardada usa «Retomar en WebNovel».
+4. Mantén abiertos el panel y la ventana del catálogo de la obra. Puedes
+   minimizarlos. Si la pestaña de Edge entra en suspensión o cierras el
+   navegador, la lectura puede interrumpirse. Se conservan los guardados.
+
+LECTURA EN SEGUNDO PLANO
+
+El lector 0.8.20 usa el catálogo abierto para solicitar el texto de cada
+capítulo público elegido sin tener que abrir todas sus páginas en pantalla.
+Solo procesa enlaces que aparecen como disponibles en ese catálogo. El
+navegador gestiona su sesión. El lector no envía credenciales a FanMerge.
+Esta opción está activada por defecto en «Motor de PC». Funciona al analizar
+la obra o pulsar «Retomar en WebNovel» con el lector 0.8.20 conectado.
+
+Si una página necesita mostrar el texto mediante JavaScript, desmarca
+«Lectura en segundo plano» y pulsa «Retomar en WebNovel». El lector volverá
+a usar la pestaña visible. Si WebNovel exige acceso o verificación, la
+lectura en segundo plano se detiene. Comprueba la obra en el navegador.
+Solo continúa si el sitio permite la lectura pública. En modo visible puedes
+completar una verificación manualmente. Si la comprobación se repite, la
+descarga se detiene. Evita repetir la verificación en bucle.
+
+Si el problema también ocurre al visitar WebNovel directamente, comprueba
+si el navegador está actualizado y si hay extensiones que bloquean scripts.
+Un rechazo del sitio, un inicio de sesión obligatorio o un capítulo de pago
+impiden guardar ese contenido. No sigas repitiendo la casilla de verificación.
+
+RITMO Y DIAGNÓSTICO
+
+Para comprobar la velocidad, en «Motor de PC» elige «Automático» o un
+intervalo manual y activa «Lectura en segundo plano». Verifica el número
+del lector. Después de unos 20 capítulos revisa «Tiempo medido». En
+«Desglose de la lectura» verás cuánto tarda la página en responder, cuánto
+tarda en llegar el HTML y cuánto lleva extraer los párrafos. Los tiempos
+de comunicación y validación se estiman por diferencia. El desglose solo
+aparece con el lector 0.8.20 en segundo plano y muestras compatibles.
+
+Al actualizar la extensión, acepta el permiso «alarmas» si Edge lo pide.
+Durante la lectura en segundo plano, el lector puede reabrir una vez
+el catálogo cerrado entre dos lecturas. La nueva pestaña queda fijada
+y en segundo plano. Para detener el trabajo utiliza «Pausar».
+Si se pierde una respuesta o interviene una verificación, comprueba el
+estado de la obra antes de pulsar «Retomar en WebNovel».
+
+El motor Node.js y la base SQLite vienen incluidos. Solo necesitas
+Python y los modelos de Turbo para la traducción opcional con Turbo.
+
+En «Motor de PC» → «Ritmo de recopilación» → «WebNovel · intervalo mínimo»,
+elige «Automático». La base es de 200 ms. El mínimo efectivo entre inicios
+es de 300 ms. Se respetan los límites más largos de la fuente. Si tenías
+un ajuste manual inferior a 200 ms, se actualizará a 200 ms.
+
+El lector reserva hasta tres capítulos consecutivos. Cada lectura necesita
+una autorización individual. Mientras el lector entrega los párrafos al
+motor, el siguiente capítulo puede esperar su turno. El contador solo
+aumenta al confirmar la escritura de un capítulo válido en SQLite.
+La media de latencia se calcula en el motor. Después de tres muestras,
+una respuesta que supera 2,2 veces la media aumenta la espera por un
+factor de 2,5 durante quince lecturas correctas. Luego disminuye en
+pasos de 50 ms. Un límite explícito del sitio siempre tiene prioridad.
+
+Un intervalo manual de 3.000 ms se conserva al actualizar. Elige
+«Automático» si prefieres un intervalo adaptable. Después de una verificación
+resuelta se aplican mínimos temporales de 3.000, 2.000, 1.500, 1.000, 750 y
+500 ms. El motor avanza un tramo por cada dos guardados correctos y luego
+vuelve al ritmo configurado. La espera pedida por la fuente y las respuestas
+HTTP 429 tienen prioridad sobre esta recuperación.
+
+«Tiempo medido» informa del promedio acumulado por capítulo y capítulos
+por minuto de la obra con el último guardado. Se mide desde que el motor
+inicia el primer intento de esa obra hasta el último guardado correcto.
+El tiempo de espera, las verificaciones y las pausas intermedias se reflejan
+cuando vuelves a guardar. Quedan fuera el análisis del catálogo, el tiempo
+posterior al último guardado y la exportación. Los duplicados, errores o
+capítulos dudosos no suman guardados. Se reinicia al cerrar el motor. Se
+mantienen en memoria hasta 64 obras recientes de la sesión.
+
+En «Copiar diagnóstico» puedes comparar el promedio acumulado con la mediana
+de los intervalos recientes. Desde diez intervalos se incluye el percentil 95
+para identificar esperas largas. El mínimo configurado entre inicios se
+indica por separado. Por ejemplo, si la lectura tarda 665 ms, el intervalo
+de 300 ms tampoco acorta la respuesta del servidor.
+
+«Entre capítulos guardados» mide la media real de guardados consecutivos
+de una misma obra y lector. La pantalla separa espera, carga y lectura,
+procesamiento y cola, y muestra la causa del intervalo. Tras cuatro muestras
+aparece un tiempo aproximado para los pendientes si la obra sigue en curso.
+Al cambiar de ritmo se inicia otra muestra. Las pausas ya reservadas se
+respetan. La duración depende de la red y de la fuente.
+
+La exportación se ejecuta en un hilo independiente sobre una instantánea.
+Puedes continuar la descarga mientras exportas. Los capítulos que lleguen
+después del inicio se incluirán en la siguiente exportación. Se admiten
+dos exportaciones simultáneas. La base usa WAL y sincronización NORMAL.
+Un corte de corriente puede hacer que se pierdan las últimas escrituras.
+Cierra el motor antes de copiar la biblioteca y conserva una copia de seguridad.
+
+En «Diagnóstico de WebNovel», «Copiar diagnóstico» copia las últimas
+etapas y respuestas del motor sin incluir títulos ni enlaces. Puedes
+consultarlo después de intentar analizar o descargar una historia.
+
+El registro local de lectura en %LOCALAPPDATA%\FanMerge\data\engine.log
+indica el dominio, la etapa y el lector. No incluye el texto del capítulo.
+
+Puedes buscar por título o número y filtrar el índice por disponibilidad.
+«Guardar» reúne todos los capítulos públicos aunque apliques un filtro.
+
+Si ya incorporaste la obra desde un solo capítulo, abre «Integridad»
+y pulsa «Buscar nuevos capítulos». Si se encuentran, pulsa «Descargar nuevos».
+Tras la recopilación, abre «Exportar» y selecciona «EPUB» o «Word · DOCX».
+
+Si el catálogo está temporalmente fuera de servicio, FanMerge intenta
+identificar el inicio de la obra desde la página disponible. En este caso,
+el título «Punto de partida» indica que seguirá los enlaces de navegación.
+
+AVISOS DE CAPÍTULOS NUEVOS
+
+FanMerge comprueba los índices de las historias guardadas por enlace cada
+seis horas mientras el motor esté encendido y sin pausar. Da prioridad a
+las descargas. Si el PC estaba apagado o suspendido, revisa las obras
+pendientes al reanudar el motor. Los archivos locales no se consultan.
+Las obras con un índice parcial requieren «Continuar índice».
+
+Cuando haya novedades, verás «Capítulos nuevos» en la biblioteca y en la
+ficha de la obra. También se solicita un aviso de Windows, sujeto a la
+configuración de notificaciones de tu PC. Los avisos de la biblioteca se
+conservan al cerrar la ventana. Si una web deja de responder, se mantiene
+el aviso anterior y FanMerge vuelve a intentarlo más tarde.
+
+Pulsa «Descargar nuevos» para actualizar el índice y poner los capítulos
+disponibles en la cola. Los capítulos anteriores se conservan. En sitios sin
+índice, el aviso puede mostrar solo el siguiente enlace. Una vez iniciada
+la descarga, FanMerge sigue la navegación pública de la obra.
+Vuelve a exportar el libro para obtener una copia con los capítulos nuevos.
+
+Para revisar una obra de inmediato, abre «Integridad» y pulsa «Buscar nuevos
+capítulos». En «Motor de PC» puedes desmarcar «Avisos de capítulos nuevos»
+si prefieres consultar las novedades únicamente a mano.
+
+FREEWEBNOVEL Y COOL18
+
+En «Analizar enlace», pega la dirección del capítulo o del hilo y revisa la
+muestra. En FreeWebNovel, el motor sigue los enlaces de capítulo de esa novela.
+En Cool18, pega el enlace del capítulo que tienes. Si FanMerge identifica la
+obra y el número, revisa los enlaces del hilo y busca otros capítulos por el
+título en el mismo foro. Desde el 7 busca del 1 al 13. La vista previa muestra
+el orden, los números sin verificar y los avisos de una búsqueda parcial.
+
+Un hilo puede contener varios capítulos o un índice de enlaces. FanMerge
+separa los capítulos cuando reconoce sus encabezados y también ordena los
+enlaces numerados de un índice. Un bloque con divisiones dudosas se conserva
+entero. Para repetir la búsqueda de una obra guardada, abre su ficha y pulsa
+«Buscar nuevos capítulos». Puedes consultar los avisos en el historial.
+
+En Cool18 la búsqueda da prioridad a los capítulos anteriores. Cuando el título
+del hilo y sus encabezados difieren, el motor usa las divisiones del texto.
+Un hilo con HTTP 403 se identifica en los avisos de la búsqueda. Si falla el
+acceso a robots.txt, verás el código y la etapa en el mensaje.
+
+Si el índice de un mensaje enlaza a secciones de esa misma página, FanMerge
+comprueba sus destinos y separa los bloques de lectura que reconoce. Para
+analizar una copia local del mensaje, selecciona su HTML en «Importar archivo».
+
+Al importar una página de Cool18 con un índice completo, la vista previa distingue
+los capítulos que traen texto de los que requieren otra publicación. Para importar
+solo lo que ya guardaste, usa «Importar archivo». Para continuar desde ese índice,
+marca «Descargar también los capítulos enlazados» antes de guardar. La biblioteca
+muestra los restantes como pendientes y conserva el texto que ya importaste.
+El lector reconoce también encabezados traducidos como «Capítulo uno».
+
+Si tienes varios hilos guardados en HTML de una misma obra de Cool18, puedes
+seleccionarlos juntos en «Importar archivo». El motor los ordena por capítulo,
+conserva juntos los rangos sin divisiones y muestra versiones distintas para
+revisión. Comprueba la vista previa antes de guardar.
+
+Si el servidor rechaza una consulta, revisa la etapa que indica el aviso.
+Un HTTP 403 puede corresponder al catálogo, a un capítulo o a la revisión
+de las reglas del sitio. FanMerge mantiene el progreso guardado. Si el sitio
+requiere una cuenta o restringe el contenido, respeta esa limitación.
+
+ABRIR SIN INSTALAR
+
+También puedes abrir FanMerge.cmd dentro de la carpeta extraída. Conserva
+toda esa carpeta junta. Esta copia usa la misma biblioteca de tu cuenta de
+Windows; los datos no se guardan junto al ZIP.
+
+WORD, EPUB Y PDF
+
+En la biblioteca abre la obra y elige «Exportar». «EPUB» descarga el libro
+en el idioma original. «Word · DOCX» descarga el documento original y abre
+una ventana donde puedes traducirlo al español. El DOCX se puede guardar
+y utilizar por separado. En Word y PDF, el índice ocupa el inicio y cada
+capítulo con texto empieza en una página nueva. En una descarga parcial
+se conserva la numeración de la obra y se omiten los capítulos vacíos.
+
+TRADUCCIÓN OPCIONAL CON TURBO
+
+La descarga por enlace y la exportación funcionan sin Turbo. Para traducir,
+abre Instalar-Turbo.cmd desde esta carpeta. Reutiliza el entorno local de
+Python 3.11 x64. Si necesitas crearlo, instala Python 3.11 de 64 bits con su
+lanzador para Windows. La primera preparación requiere conexión y varios
+GB de espacio libre. Espera a que aparezca «Turbo listo».
+
+Turbo comprueba Marian para inglés y NLLB para chino y japonés mediante
+traducciones de prueba. Si uno falla, puedes volver a ejecutar el instalador
+de esta versión. El modelo que ya funciona se conserva. En la ventana de
+Word, pulsa «Buscar modelos instalados», elige el idioma de origen y pulsa
+«Traducir o reanudar». Usa el instalador de la versión 0.8.20 para evitar
+que se reinstale la versión incompatible de Transformers.
+
+OTRA OPCIÓN DE TRADUCCIÓN
+
+Instala Ollama para Windows desde https://ollama.com .
+Abre Ollama y descarga un modelo multilingüe; por ejemplo, desde una terminal:
+  ollama pull qwen3:4b
+En la ventana de Word, pulsa Buscar modelos instalados y Traducir o reanudar.
+FanMerge procesa el texto en bloques y guarda el progreso por capítulo.
+Puedes detenerlo y volver con el mismo modelo. Al terminar, elige DOCX
+o PDF en español. La velocidad y la calidad dependen de tu equipo y del
+modelo que elijas.
+
+FUNCIONES DE FANMERGE 0.4.0
+
+• Webnovel móvil. Pega el enlace de un capítulo, de la ficha o del catálogo.
+  Para un libro antiguo con un solo capítulo, abre Buscar nuevos capítulos.
+  El número de enlaces encontrados y la disponibilidad del texto se verifican por separado.
+• AO3, FictionPress y FanFiction.net: índices mediante menús de capítulos.
+  Royal Road y Kakuyomu: índices públicos con enlaces a capítulos o episodios.
+• Los capítulos se analizan en hasta dos hilos auxiliares. SQLite agrupa el
+  guardado de cada capítulo en una transacción y usa índices para hash y pendientes.
+  El motor respeta Retry-After y retoma el libro cuando se libera el servidor.
+• Exportar ofrece Markdown. Crear antología EPUB al pie de la ventana permite
+  elegir libros en orden y reunirlos en un archivo con su tabla de contenidos.
+• Para registrar tiempos por capítulo, cierra el motor y abre
+  Diagnostico-FanMerge.cmd. El registro está en la carpeta data, archivo engine.log.
+  Para volver al modo normal, cierra el motor y usa FanMerge.cmd.
+
+IMPORTAR UN EPUB CREADO CON OTRA HERRAMIENTA
+
+Si ya tienes un EPUB sin protección y con permiso de uso, selecciona
+«Añadir historia» y luego «Desde un archivo». Para actualizar una copia
+local, importa la nueva versión del archivo. Esta edición no incluye
+extensiones de terceros.
+
+FUNCIONES HEREDADAS DE LA VERSIÓN 0.3
+
+• Interfaz de trabajo en blanco, negro y grises, con marca renovada.
+• Índices de varias páginas con deduplicación y continuación: si la revisión
+  queda parcial, usa «Continuar índice» antes de añadir la historia.
+• Si ya añadiste un índice parcial, «Buscar nuevos capítulos» o «Continuar
+  índice» retoma el punto guardado, incluso después de reiniciar el motor.
+• Las actualizaciones completas colocan los capítulos nuevos siguiendo el
+  índice y conservan los capítulos previamente guardados que desaparezcan
+  de la fuente. No se sobrescribe automáticamente su texto.
+• Consultas de biblioteca y planificación de trabajos optimizadas.
+
+DESCARGAS Y LECTURA
+
+• Para añadir una historia, pulsa «Añadir historia» y elige «Desde un
+  enlace», «Desde un archivo» o «Pegar texto». «Importar archivo» también
+  abre la importación de EPUB, HTML, TXT y copias JSON.
+• Para añadir varias historias, entra en «Motor de PC», pega los enlaces
+  en «Enlaces de historias o índices» (uno por línea, hasta 50), confirma
+  que tienes permiso para descargar el contenido y pulsa «Añadir a la cola».
+• En «Recopilaciones» puedes usar «Pausar», «Reanudar» y, cuando corresponda,
+  «Reintentar fallidos». «Pausar todo» en «Motor de PC» pausa el motor;
+  después el botón pasa a ser «Reanudar motor».
+• En «Mi biblioteca», abre un libro con «Leer historia». Usa «Exportar»
+  para guardar una copia en los formatos que ofrece la aplicación.
+• Para pasar una copia JSON entre instalaciones, usa «Exportar» →
+  «Copia de seguridad · JSON» y después «Importar copia JSON» en la otra.
+
+La compatibilidad depende del sitio y de que el contenido sea accesible.
+Un enlace válido no garantiza que un sitio permita descargarlo desde una
+aplicación. Conserva los archivos originales que importes.
+
+El motor guarda la biblioteca y el estado de las tareas en el disco del PC.
+Las descargas que usan el complemento de WebNovel necesitan el panel abierto.
+Las demás pueden continuar si lo cierras. El PC debe permanecer encendido,
+conectado a Internet y sin suspenderse.
+
+Cerrar la ventana de lectura o el navegador no cierra el motor. Para detener
+FanMerge por completo, usa «Apagar motor» en «Motor de PC», abre
+«Cerrar FanMerge» en Inicio o ejecuta Cerrar-FanMerge.cmd. Después podrás
+volver a abrir la aplicación con su
+acceso directo. FanMerge no se añade al inicio automático de Windows.
+
+DÓNDE ESTÁ TODO
+
+Aplicación instalada:
+  %LOCALAPPDATA%\FanMerge\app
+
+Biblioteca, tareas, configuración y registros:
+  %LOCALAPPDATA%\FanMerge\data
+
+Para abrir una carpeta, copia su ruta en la barra de direcciones del
+Explorador de archivos y pulsa Intro. No borres la carpeta data si quieres
+conservar tus libros.
+
+COPIA DE SEGURIDAD
+
+1. Detén el motor con «Cerrar FanMerge».
+2. Copia la carpeta %LOCALAPPDATA%\FanMerge\data completa a otro disco.
+3. Abre FanMerge otra vez cuando termine la copia.
+
+Para restaurar una copia, detén primero FanMerge y sustituye la carpeta data
+por la copia que elegiste. Guarda una copia de los datos actuales antes de
+sustituirlos. Los EPUB exportados también pueden conservarse por separado.
+
+ACTUALIZAR
+
+1. Deja que termine cualquier exportación o traducción en curso.
+2. Extrae el nuevo ZIP en otra carpeta y abre Instalar-FanMerge.cmd.
+3. Usa la nueva ventana y verifica la versión en «Añadir historia».
+
+El instalador comprueba la integridad de los archivos y sustituye la carpeta
+de la aplicación. La biblioteca de la carpeta data se conserva.
+
+DESINSTALAR
+
+Abre «Desinstalar FanMerge» en Inicio, o ejecuta Desinstalar-FanMerge.cmd.
+Se te pedirá confirmar la eliminación de la aplicación y de sus accesos
+directos. La desinstalación conserva la carpeta data y tus libros.
+
+Si usaste solamente la copia portable, detén el motor y elimina la carpeta
+extraída. Sus datos también se conservan en %LOCALAPPDATA%\FanMerge\data.
+
+SI NO SE ABRE
+
+• Comprueba que has extraído todo el ZIP. No ejecutes los archivos desde
+  la vista comprimida del Explorador.
+• Este paquete es para Windows de 64 bits en procesadores Intel o AMD.
+  Puedes comprobarlo en Configuración → Sistema → Acerca de → Tipo de sistema.
+• Si la instalación indica que FanMerge sigue funcionando, usa
+  Cerrar-FanMerge.cmd y repite la instalación.
+• Si el motor no arranca, el mensaje indicará un archivo de registro en
+  %LOCALAPPDATA%\FanMerge\data\logs. Conserva ese mensaje para diagnosticarlo.
+• Si una política del PC impide ejecutar aplicaciones o scripts, solicita
+  ayuda a quien administre ese equipo. Este paquete no modifica esas políticas.
+
+ALCANCE DE ESTA ENTREGA
+
+La aplicación incluye su motor local y utiliza el navegador como ventana.
+No es un MSI firmado ni una aplicación de Microsoft Store. El paquete se
+preparó y verificó en Linux; la instalación y los accesos directos de Windows
+requieren una comprobación final en un equipo Windows real.
+
+Las fuentes, licencias y avisos de los componentes están en
+THIRD-PARTY-NOTICES.txt, runtime\LICENSE-nodejs.txt y la carpeta licenses.

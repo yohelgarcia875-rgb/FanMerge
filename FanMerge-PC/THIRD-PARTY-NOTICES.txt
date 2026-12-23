@@ -1,0 +1,90 @@
+﻿FANMERGE — COMPONENTES Y REFERENCIAS
+
+El código original de FanMerge se distribuye con licencia MIT.
+El paquete para Windows incorpora un motor de ejecución externo.
+El repositorio de código no incluye ese ejecutable.
+
+MOTOR DEL PAQUETE PARA WINDOWS
+
+Node.js 24.22.3, distribución oficial para Windows x64.
+Origen: https://nodejs.org/dist/v24.22.3/node-v24.22.3-win-x64.zip
+Comprobaciones: https://nodejs.org/dist/v24.22.3/SHASUMS256.txt
+SHA-256 del ZIP oficial:
+e612af99f626ab415ea225af6bce5c971feb448cb5cae250bb1c3fa50c5f7d9f
+
+El ejecutable node.exe se redistribuye sin modificar. Su licencia completa,
+incluidos los avisos de las bibliotecas que contiene, se conserva en
+runtime/LICENSE-nodejs.txt. runtime/PROVENANCE.json identifica su origen
+y las sumas comprobadas durante el empaquetado. Node.js incluye SQLite;
+FanMerge utiliza el módulo node:sqlite del motor incluido.
+
+DEPENDENCIAS DE LA APLICACIÓN
+
+FanMerge usa bibliotecas de JavaScript para su interfaz, compresión,
+documentos y otras funciones. Entre ellas están React, React DOM, Scheduler,
+Lucide React, fflate y LinkeDOM. Los avisos de las dependencias de ejecución incluidas se conservan en
+licenses/THIRD-PARTY.txt. Los modelos de Turbo y Ollama son opcionales,
+se obtienen por separado y tienen sus propias condiciones de uso.
+
+REFERENCIAS DE FUNCIONALIDAD
+
+Se consultó la documentación pública de estos proyectos para estudiar
+funciones útiles. FanMerge no incluye código, adaptadores, ejecutables,
+marcas gráficas ni otros recursos de esos tres proyectos. Las referencias
+no implican afiliación, aprobación o compatibilidad completa con ellos.
+
+FanFicFare
+  https://github.com/JimmXinu/FanFicFare
+  Referencias: libros EPUB, metadatos y actualización con capítulos nuevos.
+  El proyecto declara Apache-2.0 en pyproject.toml; su archivo LICENSE
+  reúne los términos aplicables y avisos de componentes.
+  https://github.com/JimmXinu/FanFicFare/blob/main/pyproject.toml
+  https://github.com/JimmXinu/FanFicFare/blob/main/LICENSE
+
+WebToEpub
+  https://github.com/dteviot/WebToEpub
+  Referencias: revisión de detalles, progreso y conversión de capítulos
+  web a EPUB. Su documentación declara GPLv3.
+  https://github.com/dteviot/WebToEpub/blob/ExperimentalTabMode/LICENSE.md
+
+FicHub
+  https://github.com/FicHub/fichub.net
+  Referencias: añadir una URL, consultar metadatos y obtener un libro
+  descargable. Su frontend declara AGPL-3.0-or-later.
+  https://fichub.net/
+  https://github.com/FicHub/fichub.net/blob/master/LICENSE
+
+Las licencias de esos proyectos se aplican a sus respectivas obras. Si una
+versión futura incorpora código o recursos suyos, deberá revisar las
+condiciones de redistribución y conservar los avisos y las fuentes que
+correspondan. En esta versión se han implementado las funciones de FanMerge
+de forma independiente.
+
+LECTURA DE PÁGINAS PÚBLICAS DE WEBNOVEL
+
+Se revisó la forma de localizar los índices y enlaces de capítulos en
+WebToEpub (QidianParser) y webnovel2epub. La implementación es propia.
+https://github.com/dteviot/WebToEpub
+https://github.com/Takishima/webnovel2epub
+
+
+FanMerge 0.8.15 · Lector-WebNovel
+La integración local tiene código propio. Para comparar el flujo de error
+y reintento se consultó WebToEpub 1.0.15.0, en particular HttpClient.js,
+ErrorLog.js y QidianParser.js. WebToEpub no se distribuye en este paquete.
+https://github.com/dteviot/WebToEpub/releases/tag/1.0.15.0
+https://github.com/dteviot/WebToEpub/issues/1332
+
+Para comparar el manejo de esperas y errores HTTP se revisaron también
+el lector de solicitudes de FanFicFare y las indicaciones de Cloudflare.
+No se incorporó código de esos proyectos.
+https://github.com/JimmXinu/FanFicFare/blob/main/fanficfare/fetchers/fetcher_requests.py
+https://developers.cloudflare.com/cloudflare-challenges/reference/supported-browsers/
+
+FanMerge 0.8.17 · Lector-WebNovel
+Para comparar los flujos de descarga se revisaron Parser.js, HttpClient.js y
+QidianParser.js de WebToEpub 1.0.15.0,
+así como el flujo de trabajo en segundo plano de FanFicFare para Calibre.
+La implementación del lector es propia.
+https://github.com/JimmXinu/FanFicFare/blob/main/calibre-plugin/jobs.py
+https://github.com/JimmXinu/FanFicFare/issues/1133

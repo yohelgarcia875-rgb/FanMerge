@@ -1,0 +1,8 @@
+* text=auto
+*.cmd text eol=crlf
+*.mjs text eol=lf
+*.js text eol=lf
+*.png binary
+*.ico binary
+FanMerge-PC/ui/assets/index-* linguist-generated
+FanMerge-PC/ui/assets/import-*.js linguist-generated
